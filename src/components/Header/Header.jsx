@@ -20,6 +20,14 @@ const Header = () => {
           <a className="btn btn-ghost text-xl">Authentication</a>
         </div>
         <div className="navbar-center hidden lg:flex">
+          <ul className="menu menu-horizontal space-x-4">
+           {navLink}
+          </ul>
+        </div>
+        <div className="navbar-end space-x-4">
+          <Link to='/Sign_in'><button className="btn btn-accent">Sign In</button></Link>
+          <Link to='/Sign_up'><button className="btn btn-accent">Sign Up</button></Link>
+        </div>
       </div>
     );
 };
