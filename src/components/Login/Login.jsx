@@ -8,5 +8,16 @@
 //   const githubAuth = new GithubAuthProvider();
 //   const [user, setUser] = useState(null);
 
+//   const handleLoginGoogle = () => {
+//     signInWithPopup(auth, googleAuth)
+//       .then((result) => {
+//         const user = result.user;
+//         setUser(user);
+//         console.log(user);
+//       })
+//       .catch((error) => {
+//         console.log(error);
+//       });
+//   };
 
 // export default Login;
