@@ -31,5 +31,15 @@
 //         console.log(error);
 //     })
 //   }
+//   const handleLogOut = () => {
+//     signOut(auth)
+//       .then((result) => {
+//         setUser(null);
+//         console.log(result);
+//       })
+//       .catch((error) => {
+//         console.log(error);
+//       });
+//   };
 
 // export default Login;
