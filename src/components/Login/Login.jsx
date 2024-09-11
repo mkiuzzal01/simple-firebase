@@ -41,5 +41,30 @@
 //         console.log(error);
 //       });
 //   };
-
+//   return (
+//     <div className="text-center">
+//       <div>
+//         <h1 className="text-3xl">Login From</h1>
+//       </div>
+//       <div className="m-4">
+//         {user ? (
+//           <button onClick={handleLogOut} className="btn btn-accent">
+//             LogOut
+//           </button>
+//         ) : (
+//           <>
+//           <button onClick={handleLoginGoogle} className="btn btn-accent">
+//             Login with Google
+//           </button>
+          
+//           <button onClick={handleLoginGithub} className="btn btn-accent">
+//             Login with Github
+//           </button>
+//           </>
+//         )}
+//       </div>
+//       <div>
+    </div>
+//   );
+// };
 // export default Login;
