@@ -64,7 +64,18 @@
 //         )}
 //       </div>
 //       <div>
-    </div>
+//         {user && (
+//           <div>
+//             <h1>Name: {user.displayName}</h1>
+//             <p>Email: {user.email}</p>
+//             <div className="flex justify-center mt-4">
+//               <img src={user.photoURL} alt="" />
+//             </div>
+//           </div>
+//         )}
+//       </div>
+//     </div>
 //   );
 // };
+
 // export default Login;
