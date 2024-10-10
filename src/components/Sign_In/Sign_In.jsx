@@ -17,7 +17,21 @@ const Sign_Up = () => {
     setError('');
 
     signInWithEmailAndPassword(auth,email,password)
-  };
+    .then((result)=>{
+      console.log(result)
+      if(result.user.emailVerified){
+        setSignInSuccess('Sign in Successfully')
+      }else{
+        setError('Please Verify Your Email')
+      }
+      }
+    )
+    .catch(error =>{
+      setError(error.message)
+      }
+    )
+  }
+
   return <div></div>;
 };
 
