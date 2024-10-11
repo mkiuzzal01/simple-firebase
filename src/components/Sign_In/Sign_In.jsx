@@ -32,6 +32,21 @@ const Sign_Up = () => {
     )
   }
 
+  //Forget Password Verify
+  const handleResetPass = e =>{
+    e.preventDefault();
+    const email = emailRef.current.value
+    setSignInSuccess('');
+    setError('');
+    if(!email){
+      setError('Give me Email');
+      return
+    }else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      setError('Please Give a Valid Email');
+      return
+    }else{
+    }
+  };
   return <div></div>;
 };
 
