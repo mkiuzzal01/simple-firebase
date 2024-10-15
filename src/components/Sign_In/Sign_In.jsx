@@ -45,8 +45,17 @@ const Sign_Up = () => {
       setError('Please Give a Valid Email');
       return
     }else{
+      console.log(email)
+      sendPasswordResetEmail(auth,email)
+      .then(()=>{
+        setSignInSuccess('Password reset email sent!');
+      })
+      .catch((error)=>{
+        setError(error.message)
+      })
     }
-  };
+    
+  }
   return <div></div>;
 };
 
