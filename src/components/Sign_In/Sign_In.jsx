@@ -56,7 +56,40 @@ const Sign_Up = () => {
     }
     
   }
-  return <div></div>;
+    return (
+        <div className="w-5/12 border-2 rounded-lg p-5 m-auto">
+            <h1 className="text-4xl text-center">Please Sign In</h1>
+        <form onSubmit={handleSignIn} className="card-body">
+          <div className="form-control">
+            <label className="label">
+              <span className="label-text">Email</span>
+            </label>
+            <input
+              type="email"
+              ref={emailRef}
+              placeholder="email"
+              className="input input-bordered"
+              name="email"
+              required
+            />
+          </div>
+          <div className="form-control">
+            <label className="label">
+              <span className="label-text">Password</span>
+            </label>
+            <input
+              type="password"
+              placeholder="password"
+              className="input input-bordered"
+              name="password"
+              required
+            />
+            <label className="label">
+              <a href="#" onClick={handleResetPass} className="label-text-alt link link-hover">
+                Forgot password?
+        </form>
+      </div>
+    );
 };
 
 export default Sign_Up;
