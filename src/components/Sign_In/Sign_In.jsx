@@ -87,7 +87,20 @@ const Sign_Up = () => {
             <label className="label">
               <a href="#" onClick={handleResetPass} className="label-text-alt link link-hover">
                 Forgot password?
+              </a>
+            </label>
+          </div>
+          <div className="form-control mt-6">
+            <button className="btn btn-primary">Sign In</button>
+          </div>
+          <div>
+          <p>You have not Account? Please <Link to='/Sign_up'>Sign Up</Link></p>
+        </div>
         </form>
+          <div>
+            {signSuccess && <p className="text-green-600">{signSuccess}</p>}
+            {error && <p className="text-red-500">{error}</p>}
+          </div>
       </div>
     );
 };
