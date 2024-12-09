@@ -35,6 +35,22 @@ const Sign_In = () => {
       return;
     }
 
+    // validation email
+    createUserWithEmailAndPassword(auth, email, password, name, accept)
+      .then((result) => {
+        setSignInSuccess("Successfully Sign Up");
+
+        updateProfile(result.user, {
+          displayName: name,
+          photoURL: "https://example.com/jane-q-user/profile.jpg",
+        })
+          .then(() => {
+            console.log("Updated");
+          })
+          .catch((error) => {
+            console.log(error.message);
+          });
+      });
   };
   return <div></div>;
 };
