@@ -50,8 +50,17 @@ const Sign_In = () => {
           .catch((error) => {
             console.log(error.message);
           });
+        sendEmailVerification(result.user)
+          .then(() => {
+            setSignInSuccess("Please Check Your Email and Verified");
+          })
+          .catch((error) => {
+            console.log(error);
+          });
+      })
+      .catch((error) => {
+        setSignInError(error.message);
       });
-  };
   return <div></div>;
 };
 
