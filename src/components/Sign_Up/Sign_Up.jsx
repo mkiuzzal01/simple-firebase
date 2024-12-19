@@ -61,7 +61,35 @@ const Sign_In = () => {
       .catch((error) => {
         setSignInError(error.message);
       });
-  return <div></div>;
+  };
+
+  return (
+    <div className="w-5/12 border-2 rounded-lg p-5 m-auto">
+      <h1 className="text-4xl text-center">Please Sign Up</h1>
+      <form onSubmit={handelSignIn} className="card-body">
+        <div className="form-control">
+          <label className="label">
+            <span className="label-text">Name:</span>
+          </label>
+          <input
+            type="text"
+            placeholder="Name"
+            className="input input-bordered"
+            name="name"
+            required
+          />
+        </div>
+        <div className="form-control">
+          <label className="label">
+            <span className="label-text">Email</span>
+          </label>
+          <input
+            type="email"
+            placeholder="Email"
+            className="input input-bordered"
+      </form>
+    </div>
+  );
 };
 
 export default Sign_In;
