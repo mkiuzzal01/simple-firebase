@@ -87,6 +87,28 @@ const Sign_In = () => {
             type="email"
             placeholder="Email"
             className="input input-bordered"
+            name="email"
+            required
+          />
+        </div>
+        <div className="form-control">
+          <span className="label-text my-2">Password</span>
+          <label className="input input-bordered flex items-center gap-2">
+            <input
+              type={showPassword ? "text" : "password"}
+              placeholder="Password"
+              className="grow"
+              name="password"
+              required
+            />
+
+            <div>
+              <span onClick={() => setShowPassword(!showPassword)}>
+                {showPassword ? <LuEyeOff /> : <FiEye />}
+              </span>
+            </div>
+          </label>
+        </div>
       </form>
     </div>
   );
