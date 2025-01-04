@@ -109,6 +109,18 @@ const Sign_In = () => {
             </div>
           </label>
         </div>
+        <label className="flex gap-2 items-center">
+          <input type="checkbox" name="Terms" id="" />
+          <a href="#" className="label-text-alt link link-hover">
+            Terms and Condition
+          </a>
+        </label>
+        <div className="form-control mt-6">
+          <button className="btn btn-primary">Sign Up</button>
+        </div>
+        <div>
+          <p>
+            You have a Account? Please <Link to="/Sign_in">Sign In</Link>
       </form>
     </div>
   );
