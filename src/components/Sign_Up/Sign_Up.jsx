@@ -121,7 +121,11 @@ const Sign_In = () => {
         <div>
           <p>
             You have a Account? Please <Link to="/Sign_in">Sign In</Link>
+          </p>
+        </div>
       </form>
+      {signInError && <p className="text-red-500">{signInError}</p>}
+      {signInSuccess && <p className="text-green-600">{signInSuccess}</p>}
     </div>
   );
 };
