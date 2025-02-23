@@ -26,6 +26,10 @@ const router = createBrowserRouter([
         path:'/Contact',
         element:<Contact></Contact>
       },
+      {
+        path:'/Sign_in',
+        element:<Sign_In></Sign_In>
+      },
 
     ]
   },
