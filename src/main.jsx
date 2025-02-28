@@ -30,7 +30,10 @@ const router = createBrowserRouter([
         path:'/Sign_in',
         element:<Sign_In></Sign_In>
       },
-
+      {
+        path:'/Sign_up',
+        element:<Sign_Up></Sign_Up>
+      }
     ]
   },
 ]);
