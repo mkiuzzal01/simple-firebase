@@ -7,3 +7,10 @@ A React and Vite authentication demo integrating Firebase Auth with React Router
 - Profile update and email verification via `sendEmailVerification`
 - Email/password sign-in verifying `emailVerified` status
 - Password reset email flow (`sendPasswordResetEmail`)
+
+## Routes
+- `/` — Home page
+- `/About` — About page
+- `/Contact` — Contact page
+- `/Sign_in` — Sign-in and password reset form
+- `/Sign_up` — Registration form with password toggle
