@@ -14,3 +14,6 @@ A React and Vite authentication demo integrating Firebase Auth with React Router
 - `/Contact` — Contact page
 - `/Sign_in` — Sign-in and password reset form
 - `/Sign_up` — Registration form with password toggle
+
+## Tech Stack
+- React 18, Vite, React Router v6, Firebase Auth v10, Tailwind CSS, DaisyUI
