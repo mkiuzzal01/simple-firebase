@@ -17,3 +17,9 @@ A React and Vite authentication demo integrating Firebase Auth with React Router
 
 ## Tech Stack
 - React 18, Vite, React Router v6, Firebase Auth v10, Tailwind CSS, DaisyUI
+
+## Run Locally
+```bash
+npm install
+npm run dev
+```
